@@ -1,0 +1,11 @@
+D:\Flora Project\FileStorageService\FileStorageService.Domain\bin\Debug\net8.0\FileStorageService.Domain.deps.json
+D:\Flora Project\FileStorageService\FileStorageService.Domain\bin\Debug\net8.0\FileStorageService.Domain.dll
+D:\Flora Project\FileStorageService\FileStorageService.Domain\bin\Debug\net8.0\FileStorageService.Domain.pdb
+D:\Flora Project\FileStorageService\FileStorageService.Domain\obj\Debug\net8.0\FileStorageService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Flora Project\FileStorageService\FileStorageService.Domain\obj\Debug\net8.0\FileStorageService.Domain.AssemblyInfoInputs.cache
+D:\Flora Project\FileStorageService\FileStorageService.Domain\obj\Debug\net8.0\FileStorageService.Domain.AssemblyInfo.cs
+D:\Flora Project\FileStorageService\FileStorageService.Domain\obj\Debug\net8.0\FileStorageService.Domain.csproj.CoreCompileInputs.cache
+D:\Flora Project\FileStorageService\FileStorageService.Domain\obj\Debug\net8.0\FileStorageService.Domain.dll
+D:\Flora Project\FileStorageService\FileStorageService.Domain\obj\Debug\net8.0\refint\FileStorageService.Domain.dll
+D:\Flora Project\FileStorageService\FileStorageService.Domain\obj\Debug\net8.0\FileStorageService.Domain.pdb
+D:\Flora Project\FileStorageService\FileStorageService.Domain\obj\Debug\net8.0\ref\FileStorageService.Domain.dll

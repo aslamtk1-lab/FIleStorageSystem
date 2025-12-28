@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34902.65
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FileStorageService.Api", "FileStorageService.Api\FileStorageService.Api.csproj", "{B0CC8475-5DCA-4320-A373-5E7A5499ADED}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FileStorageService.Application", "FileStorageService.Application\FileStorageService.Application.csproj", "{CDE96A2B-2C4F-4EBB-8C7E-872F53E60DEF}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FileStorageService.Domain", "FileStorageService.Domain\FileStorageService.Domain.csproj", "{842F324E-A090-4AC9-B307-9F8E0AD27031}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FileStorageService.Infrastructure", "FileStorageService.Infrastructure\FileStorageService.Infrastructure.csproj", "{D9BEF2B0-A886-4A8F-B41B-650125791390}"
+EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{AC1E9A32-9663-471C-AA9E-136750C6F5B2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B0CC8475-5DCA-4320-A373-5E7A5499ADED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B0CC8475-5DCA-4320-A373-5E7A5499ADED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B0CC8475-5DCA-4320-A373-5E7A5499ADED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B0CC8475-5DCA-4320-A373-5E7A5499ADED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CDE96A2B-2C4F-4EBB-8C7E-872F53E60DEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CDE96A2B-2C4F-4EBB-8C7E-872F53E60DEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CDE96A2B-2C4F-4EBB-8C7E-872F53E60DEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CDE96A2B-2C4F-4EBB-8C7E-872F53E60DEF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{842F324E-A090-4AC9-B307-9F8E0AD27031}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{842F324E-A090-4AC9-B307-9F8E0AD27031}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{842F324E-A090-4AC9-B307-9F8E0AD27031}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{842F324E-A090-4AC9-B307-9F8E0AD27031}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D9BEF2B0-A886-4A8F-B41B-650125791390}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9BEF2B0-A886-4A8F-B41B-650125791390}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9BEF2B0-A886-4A8F-B41B-650125791390}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9BEF2B0-A886-4A8F-B41B-650125791390}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AC1E9A32-9663-471C-AA9E-136750C6F5B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC1E9A32-9663-471C-AA9E-136750C6F5B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC1E9A32-9663-471C-AA9E-136750C6F5B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC1E9A32-9663-471C-AA9E-136750C6F5B2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A02D373C-2A5F-4701-8078-375DFB305287}
+	EndGlobalSection
+EndGlobal

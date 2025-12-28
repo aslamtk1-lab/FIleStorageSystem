@@ -1,0 +1,71 @@
+<div class="list-card">
+  <div class="list-header">
+    <div>
+      <div class="title">Files</div>
+      <div class="muted">Search, preview, download, or delete files.</div>
+    </div>
+    <div class="search-group">
+      <input
+        type="text"
+        placeholder="Search by name or tag"
+        [(ngModel)]="query"
+        (keyup.enter)="onSearch()"
+        [disabled]="loading"
+      />
+      <button class="btn btn-ghost" (click)="onSearch()" [disabled]="loading">Search</button>
+    </div>
+  </div>
+
+  <div *ngIf="loading" class="muted">Loading files…</div>
+  <div *ngIf="!loading && items.length === 0" class="empty">No files found.</div>
+
+  <table *ngIf="!loading && items.length > 0" class="file-table">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Size</th>
+        <th>Type</th>
+        <th>Created</th>
+        <th>Tags</th>
+        <th class="actions">Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let item of items">
+        <td class="name">{{ item.originalName }}</td>
+        <td>{{ formatSize(item.sizeBytes) }}</td>
+        <td>{{ item.contentType }}</td>
+        <td>{{ formatDate(item.createdAtUtc) }}</td>
+        <td class="tags">{{ item.tags || '—' }}</td>
+        <td class="actions">
+          <button class="link" (click)="preview(item)">Preview</button>
+          <button class="link" (click)="download(item)">Download</button>
+          <button class="link danger" (click)="softDelete(item)">Delete</button>
+          <button
+            *ngIf="currentRole === 'admin'"
+            class="link danger"
+            (click)="hardDelete(item)"
+          >
+            Hard delete
+          </button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="pagination" *ngIf="total > pageSize">
+    <button class="btn btn-ghost" (click)="prevPage()" [disabled]="page === 1 || loading">
+      Previous
+    </button>
+    <span class="muted">
+      Page {{ page }} • Showing {{ (page - 1) * pageSize + 1 }}-{{ Math.min(page * pageSize, total) }} of {{ total }}
+    </span>
+    <button
+      class="btn btn-ghost"
+      (click)="nextPage()"
+      [disabled]="page * pageSize >= total || loading"
+    >
+      Next
+    </button>
+  </div>
+</div>

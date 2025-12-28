@@ -1,0 +1,8 @@
+version: '3.4'
+
+services:
+  filestorageservice.api:
+    image: ${DOCKER_REGISTRY-}filestorageserviceapi
+    build:
+      context: .
+      dockerfile: FileStorageService.Api/Dockerfile

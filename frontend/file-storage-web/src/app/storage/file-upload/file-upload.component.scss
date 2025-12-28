@@ -1,0 +1,98 @@
+.upload-card {
+  border: 1px solid #e1e5ec;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.upload-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.upload-body {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.file-picker {
+  position: relative;
+  border: 1px dashed #c5cad3;
+  border-radius: 6px;
+  padding: 10px 12px;
+  cursor: pointer;
+  min-width: 200px;
+  color: #1f2937;
+}
+
+.file-picker input[type='file'] {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.tags-input {
+  flex: 1;
+  min-width: 200px;
+  padding: 10px 12px;
+  border: 1px solid #c5cad3;
+  border-radius: 6px;
+}
+
+.progress {
+  position: relative;
+  margin-top: 12px;
+  background: #f3f4f6;
+  height: 10px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, #2563eb, #38bdf8);
+}
+
+.progress-text {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: #4b5563;
+}
+
+.btn {
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  color: #fff;
+}
+
+.btn[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.muted {
+  color: #6b7280;
+  font-size: 13px;
+}

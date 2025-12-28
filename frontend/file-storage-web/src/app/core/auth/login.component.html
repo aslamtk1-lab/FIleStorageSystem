@@ -1,0 +1,30 @@
+<div class="login-container">
+    <div *ngIf="(isLoggedIn$ | async); else loginForm" class="login-logged-in">
+        <span class="muted">Logged in as: </span>
+        <span class="login-role-pill">{{ auth.role | uppercase }}</span>
+        <button type="button" class="btn btn-ghost" (click)="onLogout()">Logout</button>
+    </div>
+
+    <ng-template #loginForm>
+        <form class="login-form" (ngSubmit)="onSubmit()">
+            <div class="login-field">
+                <input type="text" [(ngModel)]="username" name="username" placeholder="Username" />
+            </div>
+            <div class="login-field">
+                <input type="password" [(ngModel)]="password" name="password" placeholder="Password" />
+            </div>
+
+            <button type="submit" class="btn btn-primary" [disabled]="loading">
+                {{ loading ? 'Logging in...' : 'Login' }}
+            </button>
+
+            <div *ngIf="error" class="login-error">
+                {{ error }}
+            </div>
+            <p class="login-hint">
+                Tip: username <strong>admin</strong> gives admin role; anything else is
+                user.
+            </p>
+        </form>
+    </ng-template>
+</div>

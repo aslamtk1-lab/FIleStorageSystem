@@ -1,0 +1,31 @@
+<div class="upload-card">
+  <div class="upload-header">
+    <div>
+      <div class="title">Upload File</div>
+      <div class="muted">Choose a file and optionally add tags.</div>
+    </div>
+    <button class="btn btn-primary" (click)="upload()" [disabled]="uploading || !selectedFile">
+      {{ uploading ? 'Uploading...' : 'Upload' }}
+    </button>
+  </div>
+
+  <div class="upload-body">
+    <label class="file-picker">
+      <input type="file" (change)="onFileSelected($event)" [disabled]="uploading" />
+      <span>{{ selectedFile?.name || 'Choose a file…' }}</span>
+    </label>
+
+    <input
+      type="text"
+      class="tags-input"
+      placeholder="Tags (comma separated)"
+      [(ngModel)]="tags"
+      [disabled]="uploading"
+    />
+  </div>
+
+  <div *ngIf="uploading" class="progress">
+    <div class="progress-bar" [style.width.%]="progress"></div>
+    <span class="progress-text">{{ progress }}%</span>
+  </div>
+</div>

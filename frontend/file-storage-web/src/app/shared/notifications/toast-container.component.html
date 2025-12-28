@@ -1,0 +1,9 @@
+<div class="toast-container">
+  <div
+    *ngFor="let msg of messages$ | async"
+    [ngClass]="getClasses(msg)"
+    (click)="dismiss(msg.id)"
+  >
+    {{ msg.text }}
+  </div>
+</div>

@@ -1,0 +1,462 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Flora Project\\FileStorageService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CC8475-5DCA-4320-A373-5E7A5499ADED}|FileStorageService.Api\\FileStorageService.Api.csproj|d:\\flora project\\filestorageservice\\filestorageservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CC8475-5DCA-4320-A373-5E7A5499ADED}|FileStorageService.Api\\FileStorageService.Api.csproj|solutionrelative:filestorageservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CC8475-5DCA-4320-A373-5E7A5499ADED}|FileStorageService.Api\\FileStorageService.Api.csproj|d:\\flora project\\filestorageservice\\filestorageservice.api\\controllers\\filestoragecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CC8475-5DCA-4320-A373-5E7A5499ADED}|FileStorageService.Api\\FileStorageService.Api.csproj|solutionrelative:filestorageservice.api\\controllers\\filestoragecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hp\\Downloads\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1E9A32-9663-471C-AA9E-136750C6F5B2}|docker-compose.dcproj|d:\\flora project\\filestorageservice\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AC1E9A32-9663-471C-AA9E-136750C6F5B2}|docker-compose.dcproj|solutionrelative:launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1E9A32-9663-471C-AA9E-136750C6F5B2}|docker-compose.dcproj|d:\\flora project\\filestorageservice\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AC1E9A32-9663-471C-AA9E-136750C6F5B2}|docker-compose.dcproj|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CC8475-5DCA-4320-A373-5E7A5499ADED}|FileStorageService.Api\\FileStorageService.Api.csproj|d:\\flora project\\filestorageservice\\filestorageservice.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B0CC8475-5DCA-4320-A373-5E7A5499ADED}|FileStorageService.Api\\FileStorageService.Api.csproj|solutionrelative:filestorageservice.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1E9A32-9663-471C-AA9E-136750C6F5B2}|docker-compose.dcproj|d:\\flora project\\filestorageservice\\docker-compose.dcproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AC1E9A32-9663-471C-AA9E-136750C6F5B2}|docker-compose.dcproj|solutionrelative:docker-compose.dcproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BEF2B0-A886-4A8F-B41B-650125791390}|FileStorageService.Infrastructure\\FileStorageService.Infrastructure.csproj|d:\\flora project\\filestorageservice\\filestorageservice.infrastructure\\persistence\\repositories\\filerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BEF2B0-A886-4A8F-B41B-650125791390}|FileStorageService.Infrastructure\\FileStorageService.Infrastructure.csproj|solutionrelative:filestorageservice.infrastructure\\persistence\\repositories\\filerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE96A2B-2C4F-4EBB-8C7E-872F53E60DEF}|FileStorageService.Application\\FileStorageService.Application.csproj|d:\\flora project\\filestorageservice\\filestorageservice.application\\interfaces\\ifilerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDE96A2B-2C4F-4EBB-8C7E-872F53E60DEF}|FileStorageService.Application\\FileStorageService.Application.csproj|solutionrelative:filestorageservice.application\\interfaces\\ifilerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CC8475-5DCA-4320-A373-5E7A5499ADED}|FileStorageService.Api\\FileStorageService.Api.csproj|d:\\flora project\\filestorageservice\\filestorageservice.api\\contracts\\filelistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CC8475-5DCA-4320-A373-5E7A5499ADED}|FileStorageService.Api\\FileStorageService.Api.csproj|solutionrelative:filestorageservice.api\\contracts\\filelistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{842F324E-A090-4AC9-B307-9F8E0AD27031}|FileStorageService.Domain\\FileStorageService.Domain.csproj|d:\\flora project\\filestorageservice\\filestorageservice.domain\\entities\\filestorageentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{842F324E-A090-4AC9-B307-9F8E0AD27031}|FileStorageService.Domain\\FileStorageService.Domain.csproj|solutionrelative:filestorageservice.domain\\entities\\filestorageentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BEF2B0-A886-4A8F-B41B-650125791390}|FileStorageService.Infrastructure\\FileStorageService.Infrastructure.csproj|d:\\flora project\\filestorageservice\\filestorageservice.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BEF2B0-A886-4A8F-B41B-650125791390}|FileStorageService.Infrastructure\\FileStorageService.Infrastructure.csproj|solutionrelative:filestorageservice.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BEF2B0-A886-4A8F-B41B-650125791390}|FileStorageService.Infrastructure\\FileStorageService.Infrastructure.csproj|d:\\flora project\\filestorageservice\\filestorageservice.infrastructure\\persistence\\health\\filestorageoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BEF2B0-A886-4A8F-B41B-650125791390}|FileStorageService.Infrastructure\\FileStorageService.Infrastructure.csproj|solutionrelative:filestorageservice.infrastructure\\persistence\\health\\filestorageoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BEF2B0-A886-4A8F-B41B-650125791390}|FileStorageService.Infrastructure\\FileStorageService.Infrastructure.csproj|d:\\flora project\\filestorageservice\\filestorageservice.infrastructure\\persistence\\health\\filestoragehealthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BEF2B0-A886-4A8F-B41B-650125791390}|FileStorageService.Infrastructure\\FileStorageService.Infrastructure.csproj|solutionrelative:filestorageservice.infrastructure\\persistence\\health\\filestoragehealthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BEF2B0-A886-4A8F-B41B-650125791390}|FileStorageService.Infrastructure\\FileStorageService.Infrastructure.csproj|d:\\flora project\\filestorageservice\\filestorageservice.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BEF2B0-A886-4A8F-B41B-650125791390}|FileStorageService.Infrastructure\\FileStorageService.Infrastructure.csproj|solutionrelative:filestorageservice.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BEF2B0-A886-4A8F-B41B-650125791390}|FileStorageService.Infrastructure\\FileStorageService.Infrastructure.csproj|d:\\flora project\\filestorageservice\\filestorageservice.infrastructure\\persistence\\repositories\\filestoragerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BEF2B0-A886-4A8F-B41B-650125791390}|FileStorageService.Infrastructure\\FileStorageService.Infrastructure.csproj|solutionrelative:filestorageservice.infrastructure\\persistence\\repositories\\filestoragerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE96A2B-2C4F-4EBB-8C7E-872F53E60DEF}|FileStorageService.Application\\FileStorageService.Application.csproj|d:\\flora project\\filestorageservice\\filestorageservice.application\\interfaces\\ifilestoragehealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDE96A2B-2C4F-4EBB-8C7E-872F53E60DEF}|FileStorageService.Application\\FileStorageService.Application.csproj|solutionrelative:filestorageservice.application\\interfaces\\ifilestoragehealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE96A2B-2C4F-4EBB-8C7E-872F53E60DEF}|FileStorageService.Application\\FileStorageService.Application.csproj|d:\\flora project\\filestorageservice\\filestorageservice.application\\interfaces\\ifilestorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDE96A2B-2C4F-4EBB-8C7E-872F53E60DEF}|FileStorageService.Application\\FileStorageService.Application.csproj|solutionrelative:filestorageservice.application\\interfaces\\ifilestorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CC8475-5DCA-4320-A373-5E7A5499ADED}|FileStorageService.Api\\FileStorageService.Api.csproj|d:\\flora project\\filestorageservice\\filestorageservice.api\\health\\storagehealthcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CC8475-5DCA-4320-A373-5E7A5499ADED}|FileStorageService.Api\\FileStorageService.Api.csproj|solutionrelative:filestorageservice.api\\health\\storagehealthcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CC8475-5DCA-4320-A373-5E7A5499ADED}|FileStorageService.Api\\FileStorageService.Api.csproj|d:\\flora project\\filestorageservice\\filestorageservice.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CC8475-5DCA-4320-A373-5E7A5499ADED}|FileStorageService.Api\\FileStorageService.Api.csproj|solutionrelative:filestorageservice.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BEF2B0-A886-4A8F-B41B-650125791390}|FileStorageService.Infrastructure\\FileStorageService.Infrastructure.csproj|d:\\flora project\\filestorageservice\\filestorageservice.infrastructure\\filestorageservice.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D9BEF2B0-A886-4A8F-B41B-650125791390}|FileStorageService.Infrastructure\\FileStorageService.Infrastructure.csproj|solutionrelative:filestorageservice.infrastructure\\filestorageservice.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE96A2B-2C4F-4EBB-8C7E-872F53E60DEF}|FileStorageService.Application\\FileStorageService.Application.csproj|d:\\flora project\\filestorageservice\\filestorageservice.application\\filestorageservice.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CDE96A2B-2C4F-4EBB-8C7E-872F53E60DEF}|FileStorageService.Application\\FileStorageService.Application.csproj|solutionrelative:filestorageservice.application\\filestorageservice.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CC8475-5DCA-4320-A373-5E7A5499ADED}|FileStorageService.Api\\FileStorageService.Api.csproj|d:\\flora project\\filestorageservice\\filestorageservice.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B0CC8475-5DCA-4320-A373-5E7A5499ADED}|FileStorageService.Api\\FileStorageService.Api.csproj|solutionrelative:filestorageservice.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hp\\Downloads\\FileStorageHealthCleanArch\\src\\Infrastructure\\Persistence\\Health\\FileStorageOptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hp\\Downloads\\FileStorageHealthCleanArch\\src\\Infrastructure\\Persistence\\Health\\FileStorageHealthRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hp\\Downloads\\FileStorageHealthCleanArch\\src\\Application\\Interfaces\\IFileStorageHealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hp\\Downloads\\FileStorageHealthCleanArch\\src\\API\\FileStorageHealthCheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0CC8475-5DCA-4320-A373-5E7A5499ADED}|FileStorageService.Api\\FileStorageService.Api.csproj|d:\\flora project\\filestorageservice\\filestorageservice.api\\middleware\\correlationidmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0CC8475-5DCA-4320-A373-5E7A5499ADED}|FileStorageService.Api\\FileStorageService.Api.csproj|solutionrelative:filestorageservice.api\\middleware\\correlationidmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 17,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Downloads\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Downloads\\Program.cs",
+              "ViewState": "AQIAAGsAAAAAAAAAAAAcwIQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T22:24:56.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\launchSettings.json",
+              "RelativeDocumentMoniker": "launchSettings.json",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\launchSettings.json",
+              "RelativeToolTip": "launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-28T22:20:51.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-12-28T22:20:45.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\FileStorageService.Api\\Dockerfile",
+              "RelativeDocumentMoniker": "FileStorageService.Api\\Dockerfile",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\FileStorageService.Api\\Dockerfile",
+              "RelativeToolTip": "FileStorageService.Api\\Dockerfile",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-28T22:20:20.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "docker-compose.dcproj",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\docker-compose.dcproj",
+              "RelativeDocumentMoniker": "docker-compose.dcproj",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\docker-compose.dcproj",
+              "RelativeToolTip": "docker-compose.dcproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-28T22:00:48.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FileListItemDto.cs",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\FileStorageService.Api\\Contracts\\FileListItemDto.cs",
+              "RelativeDocumentMoniker": "FileStorageService.Api\\Contracts\\FileListItemDto.cs",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\FileStorageService.Api\\Contracts\\FileListItemDto.cs",
+              "RelativeToolTip": "FileStorageService.Api\\Contracts\\FileListItemDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T20:58:40.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\FileStorageService.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "FileStorageService.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\FileStorageService.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "FileStorageService.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T20:47:36.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FileStorageService.Application.csproj",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\FileStorageService.Application\\FileStorageService.Application.csproj",
+              "RelativeDocumentMoniker": "FileStorageService.Application\\FileStorageService.Application.csproj",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\FileStorageService.Application\\FileStorageService.Application.csproj",
+              "RelativeToolTip": "FileStorageService.Application\\FileStorageService.Application.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-28T15:26:49.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FileStorageOptions.cs",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\FileStorageService.Infrastructure\\Persistence\\Health\\FileStorageOptions.cs",
+              "RelativeDocumentMoniker": "FileStorageService.Infrastructure\\Persistence\\Health\\FileStorageOptions.cs",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\FileStorageService.Infrastructure\\Persistence\\Health\\FileStorageOptions.cs",
+              "RelativeToolTip": "FileStorageService.Infrastructure\\Persistence\\Health\\FileStorageOptions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:24:38.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FileStorageHealthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Downloads\\FileStorageHealthCleanArch\\src\\Infrastructure\\Persistence\\Health\\FileStorageHealthRepository.cs",
+              "ToolTip": "C:\\Users\\hp\\Downloads\\FileStorageHealthCleanArch\\src\\Infrastructure\\Persistence\\Health\\FileStorageHealthRepository.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAABBwC4AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:24:01.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FileStorageHealthRepository.cs",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\FileStorageService.Infrastructure\\Persistence\\Health\\FileStorageHealthRepository.cs",
+              "RelativeDocumentMoniker": "FileStorageService.Infrastructure\\Persistence\\Health\\FileStorageHealthRepository.cs",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\FileStorageService.Infrastructure\\Persistence\\Health\\FileStorageHealthRepository.cs",
+              "RelativeToolTip": "FileStorageService.Infrastructure\\Persistence\\Health\\FileStorageHealthRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:23:58.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FileStorageService.Infrastructure.csproj",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\FileStorageService.Infrastructure\\FileStorageService.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "FileStorageService.Infrastructure\\FileStorageService.Infrastructure.csproj",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\FileStorageService.Infrastructure\\FileStorageService.Infrastructure.csproj",
+              "RelativeToolTip": "FileStorageService.Infrastructure\\FileStorageService.Infrastructure.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-28T12:17:28.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FileStorageOptions.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Downloads\\FileStorageHealthCleanArch\\src\\Infrastructure\\Persistence\\Health\\FileStorageOptions.cs",
+              "ToolTip": "C:\\Users\\hp\\Downloads\\FileStorageHealthCleanArch\\src\\Infrastructure\\Persistence\\Health\\FileStorageOptions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:23:10.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IFileStorageHealth.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Downloads\\FileStorageHealthCleanArch\\src\\Application\\Interfaces\\IFileStorageHealth.cs",
+              "ToolTip": "C:\\Users\\hp\\Downloads\\FileStorageHealthCleanArch\\src\\Application\\Interfaces\\IFileStorageHealth.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:22:54.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FileStorageHealthCheck.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Downloads\\FileStorageHealthCleanArch\\src\\API\\FileStorageHealthCheck.cs",
+              "ToolTip": "C:\\Users\\hp\\Downloads\\FileStorageHealthCleanArch\\src\\API\\FileStorageHealthCheck.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAABBwCQAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T15:21:42.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CorrelationIdMiddleware.cs",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\FileStorageService.Api\\Middleware\\CorrelationIdMiddleware.cs",
+              "RelativeDocumentMoniker": "FileStorageService.Api\\Middleware\\CorrelationIdMiddleware.cs",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\FileStorageService.Api\\Middleware\\CorrelationIdMiddleware.cs",
+              "RelativeToolTip": "FileStorageService.Api\\Middleware\\CorrelationIdMiddleware.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T12:48:22.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\FileStorageService.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "FileStorageService.Api\\appsettings.Development.json",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\FileStorageService.Api\\appsettings.Development.json",
+              "RelativeToolTip": "FileStorageService.Api\\appsettings.Development.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-28T12:37:49.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\FileStorageService.Api\\Program.cs",
+              "RelativeDocumentMoniker": "FileStorageService.Api\\Program.cs",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\FileStorageService.Api\\Program.cs",
+              "RelativeToolTip": "FileStorageService.Api\\Program.cs",
+              "ViewState": "AQIAABIAAACAZmZmZmYkwB4AAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T12:22:23.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\FileStorageService.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "FileStorageService.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\FileStorageService.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "FileStorageService.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T12:16:35.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IFileStorageHealth.cs",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\FileStorageService.Application\\Interfaces\\IFileStorageHealth.cs",
+              "RelativeDocumentMoniker": "FileStorageService.Application\\Interfaces\\IFileStorageHealth.cs",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\FileStorageService.Application\\Interfaces\\IFileStorageHealth.cs",
+              "RelativeToolTip": "FileStorageService.Application\\Interfaces\\IFileStorageHealth.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T12:03:02.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "StorageHealthCheck.cs",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\FileStorageService.Api\\Health\\StorageHealthCheck.cs",
+              "RelativeDocumentMoniker": "FileStorageService.Api\\Health\\StorageHealthCheck.cs",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\FileStorageService.Api\\Health\\StorageHealthCheck.cs",
+              "RelativeToolTip": "FileStorageService.Api\\Health\\StorageHealthCheck.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:59:46.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\FileStorageService.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "FileStorageService.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\FileStorageService.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "FileStorageService.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AQIAAAQAAAAANDMzMzMLwAoAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:46:51.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FileStorageEntities.cs",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\FileStorageService.Domain\\Entities\\FileStorageEntities.cs",
+              "RelativeDocumentMoniker": "FileStorageService.Domain\\Entities\\FileStorageEntities.cs",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\FileStorageService.Domain\\Entities\\FileStorageEntities.cs",
+              "RelativeToolTip": "FileStorageService.Domain\\Entities\\FileStorageEntities.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:49:28.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FileStorageRepository.cs",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\FileStorageService.Infrastructure\\Persistence\\Repositories\\FileStorageRepository.cs",
+              "RelativeDocumentMoniker": "FileStorageService.Infrastructure\\Persistence\\Repositories\\FileStorageRepository.cs",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\FileStorageService.Infrastructure\\Persistence\\Repositories\\FileStorageRepository.cs",
+              "RelativeToolTip": "FileStorageService.Infrastructure\\Persistence\\Repositories\\FileStorageRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:38:19.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IFileStorage.cs",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\FileStorageService.Application\\Interfaces\\IFileStorage.cs",
+              "RelativeDocumentMoniker": "FileStorageService.Application\\Interfaces\\IFileStorage.cs",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\FileStorageService.Application\\Interfaces\\IFileStorage.cs",
+              "RelativeToolTip": "FileStorageService.Application\\Interfaces\\IFileStorage.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:36:40.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FileRepository.cs",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\FileStorageService.Infrastructure\\Persistence\\Repositories\\FileRepository.cs",
+              "RelativeDocumentMoniker": "FileStorageService.Infrastructure\\Persistence\\Repositories\\FileRepository.cs",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\FileStorageService.Infrastructure\\Persistence\\Repositories\\FileRepository.cs",
+              "RelativeToolTip": "FileStorageService.Infrastructure\\Persistence\\Repositories\\FileRepository.cs",
+              "ViewState": "AQIAABMAAABAMzMzMzMrwCwAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:33:05.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IFileRepository.cs",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\FileStorageService.Application\\Interfaces\\IFileRepository.cs",
+              "RelativeDocumentMoniker": "FileStorageService.Application\\Interfaces\\IFileRepository.cs",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\FileStorageService.Application\\Interfaces\\IFileRepository.cs",
+              "RelativeToolTip": "FileStorageService.Application\\Interfaces\\IFileRepository.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAawBIAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:32:37.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FileStorageController.cs",
+              "DocumentMoniker": "D:\\Flora Project\\FileStorageService\\FileStorageService.Api\\Controllers\\FileStorageController.cs",
+              "RelativeDocumentMoniker": "FileStorageService.Api\\Controllers\\FileStorageController.cs",
+              "ToolTip": "D:\\Flora Project\\FileStorageService\\FileStorageService.Api\\Controllers\\FileStorageController.cs",
+              "RelativeToolTip": "FileStorageService.Api\\Controllers\\FileStorageController.cs",
+              "ViewState": "AQIAAAMAAACAZmZmZmYkwBIAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:30:53.645Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

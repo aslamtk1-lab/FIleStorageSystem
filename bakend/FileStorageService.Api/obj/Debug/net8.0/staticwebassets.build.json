@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "A3HsuP26lagp1Ey7Edw5KBAG5mZIZ80L7Dl5Dv/GBRQ=",
+  "Source": "FileStorageService.Api",
+  "BasePath": "_content/FileStorageService.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

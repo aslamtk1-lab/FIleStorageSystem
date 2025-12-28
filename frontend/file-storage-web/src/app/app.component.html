@@ -1,0 +1,24 @@
+<div class="app-shell">
+  <div class="app-card">
+    <header class="app-header">
+      <div>
+        <div class="app-title">Enterprise File Storage</div>
+        <div class="muted">Upload, preview, and manage files securely.</div>
+      </div>
+
+      <app-login></app-login>
+    </header>
+
+    <ng-container *ngIf="(isLoggedIn$ | async); else loginHint">
+      <app-file-upload (uploaded)="onFileUploaded()"></app-file-upload>
+
+      <app-file-list [currentRole]="(role$ | async) ?? 'user'"></app-file-list>
+    </ng-container>
+
+    <ng-template #loginHint>
+      <p>Please log in to manage files.</p>
+    </ng-template>
+  </div>
+
+  <app-toast-container></app-toast-container>
+</div>
